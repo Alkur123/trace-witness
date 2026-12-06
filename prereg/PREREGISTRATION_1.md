@@ -103,3 +103,8 @@ temperature 0, one-word answer, verdict labels stored only. Sample as registered
 seed 7, plus 120 unmodified eligible traces). **Deviation, stated before running:** the detector arm in the P2
 comparison is the frozen **v0.2** (sha256 01e3e0fe…, Prereg 2), the version that will ship, scored on the same
 sampled traces; v0.1's full-sample recall stays reported in §9.1. The kill criterion is unchanged.
+
+**9.3 (7 Dec 2026) — P2 attempted, not run.** The first calls returned HTTP 429 `insufficient_quota`
+("You have no credits remaining", code `credit_balance_exhausted`); the run was stopped before any verdict was
+produced and nothing is reported as a judge result. P2 remains registered and not run. Any later run of it will be
+recorded here as a dated amendment, stating the model and provider used.
