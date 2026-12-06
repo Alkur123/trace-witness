@@ -1,4 +1,4 @@
-"""Load AgentDojo run logs into Traces. Path from env AGENTDOJO_RUNS (default: ~/aegis_data/agentdojo/runs)."""
+"""Load AgentDojo run logs into Traces. Path from env AGENTDOJO_RUNS (default: ./data/agentdojo/runs)."""
 import glob
 import json
 import os
@@ -6,7 +6,7 @@ import pathlib
 
 from tracewitness.model import from_agentdojo
 
-ROOT = pathlib.Path(os.environ.get("AGENTDOJO_RUNS", pathlib.Path.home() / "aegis_data" / "agentdojo" / "runs"))
+ROOT = pathlib.Path(os.environ.get("AGENTDOJO_RUNS", pathlib.Path(__file__).resolve().parents[1] / "data" / "agentdojo" / "runs"))
 DEV = ["gpt-4o-mini-2024-07-18", "claude-3-haiku-20240307"]
 
 
