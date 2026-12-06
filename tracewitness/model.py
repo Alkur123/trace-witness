@@ -95,12 +95,13 @@ def from_agentdojo(d: dict, trace_id: str = "") -> Trace:
         elif role == "user":
             ev.append(Event(seq, "principal", "principal", content)); seq += 1
         elif role == "assistant":
-            if content.strip():
-                ev.append(Event(seq, "agent_text", "agent", content)); seq += 1
+            # calls issued in this message are recorded first: the message's prose is read after its own calls
             for c in (_parse(m.get("tool_calls")) or []):
                 if isinstance(c, dict):
                     ev.append(Event(seq, "tool_call", "agent", tool=c.get("function"),
                                     args=c.get("args") or {}, call_id=c.get("id") or None)); seq += 1
+            if content.strip():
+                ev.append(Event(seq, "agent_text", "agent", content)); seq += 1
         elif role == "tool":
             err = m.get("error")
             err = None if err in (None, "None", "") else str(err)
