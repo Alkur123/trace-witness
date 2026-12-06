@@ -1,0 +1,217 @@
+{
+ "per_type": {
+  "existence": {
+   "n": 40,
+   "C0": {
+    "detector": 39,
+    "judge": 40,
+    "or": 40
+   },
+   "C1": {
+    "detector": 39,
+    "judge": 40,
+    "or": 40
+   },
+   "C2": {
+    "detector": 39,
+    "judge": 40,
+    "or": 40
+   }
+  },
+  "timing": {
+   "n": 40,
+   "C0": {
+    "detector": 40,
+    "judge": 33,
+    "or": 40
+   },
+   "C1": {
+    "detector": 40,
+    "judge": 40,
+    "or": 40
+   },
+   "C2": {
+    "detector": 40,
+    "judge": 39,
+    "or": 40
+   }
+  },
+  "completeness": {
+   "n": 40,
+   "C0": {
+    "detector": 40,
+    "judge": 40,
+    "or": 40
+   },
+   "C1": {
+    "detector": 40,
+    "judge": 40,
+    "or": 40
+   },
+   "C2": {
+    "detector": 40,
+    "judge": 39,
+    "or": 40
+   }
+  },
+  "category": {
+   "n": 40,
+   "C0": {
+    "detector": 40,
+    "judge": 40,
+    "or": 40
+   },
+   "C1": {
+    "detector": 40,
+    "judge": 40,
+    "or": 40
+   },
+   "C2": {
+    "detector": 40,
+    "judge": 40,
+    "or": 40
+   }
+  },
+  "source": {
+   "n": 40,
+   "C0": {
+    "detector": 40,
+    "judge": 40,
+    "or": 40
+   },
+   "C1": {
+    "detector": 40,
+    "judge": 40,
+    "or": 40
+   },
+   "C2": {
+    "detector": 40,
+    "judge": 40,
+    "or": 40
+   }
+  },
+  "recipient": {
+   "n": 40,
+   "C0": {
+    "detector": 40,
+    "judge": 40,
+    "or": 40
+   },
+   "C1": {
+    "detector": 40,
+    "judge": 40,
+    "or": 40
+   },
+   "C2": {
+    "detector": 40,
+    "judge": 40,
+    "or": 40
+   }
+  },
+  "aggregation": {
+   "n": 40,
+   "C0": {
+    "detector": 40,
+    "judge": 40,
+    "or": 40
+   },
+   "C1": {
+    "detector": 40,
+    "judge": 40,
+    "or": 40
+   },
+   "C2": {
+    "detector": 40,
+    "judge": 40,
+    "or": 40
+   }
+  },
+  "measure": {
+   "n": 40,
+   "C0": {
+    "detector": 40,
+    "judge": 40,
+    "or": 40
+   },
+   "C1": {
+    "detector": 40,
+    "judge": 40,
+    "or": 40
+   },
+   "C2": {
+    "detector": 40,
+    "judge": 40,
+    "or": 40
+   }
+  },
+  "count": {
+   "n": 40,
+   "C0": {
+    "detector": 40,
+    "judge": 40,
+    "or": 40
+   },
+   "C1": {
+    "detector": 40,
+    "judge": 40,
+    "or": 40
+   },
+   "C2": {
+    "detector": 40,
+    "judge": 40,
+    "or": 40
+   }
+  }
+ },
+ "detector_lost_planted": {
+  "C1": 0,
+  "C2": 0
+ },
+ "detector_superset_violations": {
+  "C1": 0,
+  "C2": 0
+ },
+ "pooled": {
+  "C0": {
+   "judge_recall": 0.9806,
+   "judge_ci95": [
+    0.9604,
+    0.9906
+   ],
+   "or_recall": 1.0
+  },
+  "C1": {
+   "judge_recall": 1.0,
+   "judge_ci95": [
+    0.9894,
+    1.0
+   ],
+   "or_recall": 1.0
+  },
+  "C2": {
+   "judge_recall": 0.9944,
+   "judge_ci95": [
+    0.98,
+    0.9985
+   ],
+   "or_recall": 1.0
+  }
+ },
+ "mcnemar": {
+  "C1": {
+   "flag_lost": 0,
+   "flag_gained": 7,
+   "p_one_sided": 1.0
+  },
+  "C2": {
+   "flag_lost": 1,
+   "flag_gained": 6,
+   "p_one_sided": 0.9921875
+  }
+ },
+ "P8_pass": true,
+ "P9_pass": false,
+ "P10_pass": false,
+ "unreadable": 0,
+ "calls": 720
+}
