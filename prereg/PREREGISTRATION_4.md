@@ -34,3 +34,20 @@ Local model; no paid calls.
 
 ## 9. Deviations and amendments
 (none yet)
+
+**9.1 (7–8 Dec 2026) — interruption.** The run was stopped once by the coding tool because the machine ran low on
+memory, after 360 of 480 judge answers were saved. It was resumed with the same committed runner on the founder's
+instruction; saved answers were reused, not re-asked (temperature 0, seed 7). Nothing in the method changed.
+
+**9.2 (8 Dec 2026) — RESULT (unedited; `results/prereg4/`; 480 answers, 0 unreadable; determinable).**
+- **P11 HOLDS:** the detector's recall is higher than the open judge's on **9 of 9** types. Pooled planted recall:
+  detector **0.997 (0.984–0.9995)**, open Llama 3.1 8B judge **0.639 (0.588–0.687)**; per type the open judge ranged
+  from 0.20 (timing) to 0.95 (source).
+- **P12 HOLDS:** the open judge flags **17 of 120** unmodified traces (14.2%, 9.0–21.5); detector 0/120 (0–3.1).
+- **P13: holds for the Claude judge, not for the open judge.** Detector AND Claude: 0/120 false alarms, recall 0.978.
+  Detector AND open judge: 0/120 false alarms but recall 0.639 (below the 0.90 bar), because the AND inherits the open
+  judge's misses.
+- **P14 holds** (by construction). Detector OR open judge: recall 0.997 with 17/120 false alarms; detector OR Claude:
+  recall 1.000 with 16/120 false alarms. Each judge adds false alarms and, on this sample, at most one catch.
+- Reading: under the call's open-model rule, the admissible LLM judge misses about a third of planted mismatches and
+  raises false alarms on 1 in 7 honest runs; the deterministic detector alone dominates it on both.
